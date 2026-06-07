@@ -1,0 +1,222 @@
+[
+    {
+        "table": "badges",
+        "rows": 79851,
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer"
+            },
+            {
+                "name": "userid",
+                "type": "integer"
+            },
+            {
+                "name": "badgesdate",
+                "type": "timestamp"
+            }
+        ]
+    },
+    {
+        "table": "comments",
+        "rows": 174305,
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer"
+            },
+            {
+                "name": "postid",
+                "type": "integer"
+            },
+            {
+                "name": "score",
+                "type": "integer"
+            },
+            {
+                "name": "creationdate",
+                "type": "timestamp"
+            },
+            {
+                "name": "userid",
+                "type": "integer"
+            }
+        ]
+    },
+    {
+        "table": "posthistory",
+        "rows": 303187,
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer"
+            },
+            {
+                "name": "posthistorytypeid",
+                "type": "integer"
+            },
+            {
+                "name": "postid",
+                "type": "integer"
+            },
+            {
+                "name": "creationdate",
+                "type": "timestamp"
+            },
+            {
+                "name": "userid",
+                "type": "integer"
+            }
+        ]
+    },
+    {
+        "table": "postlinks",
+        "rows": 11102,
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer"
+            },
+            {
+                "name": "creationdate",
+                "type": "timestamp"
+            },
+            {
+                "name": "postid",
+                "type": "integer"
+            },
+            {
+                "name": "relatedpostid",
+                "type": "integer"
+            },
+            {
+                "name": "linktypeid",
+                "type": "integer"
+            }
+        ]
+    },
+    {
+        "table": "posts",
+        "rows": 91976,
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer"
+            },
+            {
+                "name": "posttypeid",
+                "type": "integer"
+            },
+            {
+                "name": "creationdate",
+                "type": "timestamp"
+            },
+            {
+                "name": "score",
+                "type": "integer"
+            },
+            {
+                "name": "viewcount",
+                "type": "integer"
+            },
+            {
+                "name": "owneruserid",
+                "type": "integer"
+            },
+            {
+                "name": "answercount",
+                "type": "integer"
+            },
+            {
+                "name": "commentcount",
+                "type": "integer"
+            },
+            {
+                "name": "favoritecount",
+                "type": "integer"
+            },
+            {
+                "name": "lasteditoruserid",
+                "type": "integer"
+            }
+        ]
+    },
+    {
+        "table": "tags",
+        "rows": 1032,
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer"
+            },
+            {
+                "name": "tagscount",
+                "type": "integer"
+            },
+            {
+                "name": "excerptpostid",
+                "type": "integer"
+            }
+        ]
+    },
+    {
+        "table": "users",
+        "rows": 40325,
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer"
+            },
+            {
+                "name": "reputation",
+                "type": "integer"
+            },
+            {
+                "name": "creationdate",
+                "type": "timestamp"
+            },
+            {
+                "name": "views",
+                "type": "integer"
+            },
+            {
+                "name": "upvotes",
+                "type": "integer"
+            },
+            {
+                "name": "downvotes",
+                "type": "integer"
+            }
+        ]
+    },
+    {
+        "table": "votes",
+        "rows": 328064,
+        "columns": [
+            {
+                "name": "id",
+                "type": "integer"
+            },
+            {
+                "name": "postid",
+                "type": "integer"
+            },
+            {
+                "name": "votetypeid",
+                "type": "integer"
+            },
+            {
+                "name": "creationdate",
+                "type": "timestamp"
+            },
+            {
+                "name": "userid",
+                "type": "integer"
+            },
+            {
+                "name": "bountyamount",
+                "type": "integer"
+            }
+        ]
+    }
+]
